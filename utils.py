@@ -13,6 +13,7 @@ RAIZ = Path(__file__).resolve().parent
 DADOS = RAIZ / "dados"
 RESULTADOS = RAIZ / "resultados"
 SEED = 42
+EPS = 1e-4  # evita log(0) nas probabilidades
 
 CAT = (
     [f"Product_Info_{i}" for i in (1, 2, 3, 5, 6, 7)]
@@ -265,3 +266,14 @@ class PCAColunas(BaseEstimator, TransformerMixin):
         for i in range(self.k):
             X[f"{self.prefixo}_{i + 1}"] = comp[:, i]
         return X
+
+def logit(p):
+    return np.log((p + EPS) / (1 - p + EPS))
+
+
+def preve_stack(partes, df):
+    """Probabilidades do stack E15 a partir das colunas cruas: 7 binárias 'Response > i' + modelo base + meta-modelo.
+    Arredonda as entradas do meta em 4 casas, como nas OOF em que ele foi treinado."""
+    B = np.column_stack([m.predict_proba(df)[:, 1] for m in partes["binarias"]]).round(4)
+    P = partes["base"].predict_proba(df).round(4)
+    return partes["meta"].predict_proba(np.hstack([logit(B), np.log(P + EPS)]))
