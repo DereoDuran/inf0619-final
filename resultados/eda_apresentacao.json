@@ -1,0 +1,2495 @@
+{
+ "n": 47504,
+ "entropia_nats": 1.8067371844418116,
+ "dist_classes": [
+  0.1033,
+  0.1103,
+  0.017,
+  0.0241,
+  0.0908,
+  0.1891,
+  0.1362,
+  0.3292
+ ],
+ "tipos": {
+  "categórica": 60,
+  "contínua": 13,
+  "discreta": 5,
+  "keyword": 48
+ },
+ "variaveis": [
+  {
+   "coluna": "Product_Info_1",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Product_Info_2",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 19
+  },
+  {
+   "coluna": "Product_Info_3",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 30
+  },
+  {
+   "coluna": "Product_Info_4",
+   "familia": "Product_Info",
+   "tipo": "contínua",
+   "ausente": 0.0,
+   "valores": 1223
+  },
+  {
+   "coluna": "Product_Info_5",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Product_Info_6",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Product_Info_7",
+   "familia": "Product_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Ins_Age",
+   "familia": "Ins_Age, Ht, Wt, BMI",
+   "tipo": "contínua",
+   "ausente": 0.0,
+   "valores": 65
+  },
+  {
+   "coluna": "Ht",
+   "familia": "Ins_Age, Ht, Wt, BMI",
+   "tipo": "contínua",
+   "ausente": 0.0,
+   "valores": 37
+  },
+  {
+   "coluna": "Wt",
+   "familia": "Ins_Age, Ht, Wt, BMI",
+   "tipo": "contínua",
+   "ausente": 0.0,
+   "valores": 294
+  },
+  {
+   "coluna": "BMI",
+   "familia": "Ins_Age, Ht, Wt, BMI",
+   "tipo": "contínua",
+   "ausente": 0.0,
+   "valores": 3078
+  },
+  {
+   "coluna": "Employment_Info_1",
+   "familia": "Employment_Info",
+   "tipo": "contínua",
+   "ausente": 0.0002526103065005052,
+   "valores": 1668
+  },
+  {
+   "coluna": "Employment_Info_2",
+   "familia": "Employment_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 33
+  },
+  {
+   "coluna": "Employment_Info_3",
+   "familia": "Employment_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Employment_Info_4",
+   "familia": "Employment_Info",
+   "tipo": "contínua",
+   "ausente": 0.11363253620747726,
+   "valores": 748
+  },
+  {
+   "coluna": "Employment_Info_5",
+   "familia": "Employment_Info",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Employment_Info_6",
+   "familia": "Employment_Info",
+   "tipo": "contínua",
+   "ausente": 0.18160575951498822,
+   "valores": 882
+  },
+  {
+   "coluna": "InsuredInfo_1",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "InsuredInfo_2",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "InsuredInfo_3",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 11
+  },
+  {
+   "coluna": "InsuredInfo_4",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "InsuredInfo_5",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "InsuredInfo_6",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "InsuredInfo_7",
+   "familia": "InsuredInfo",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Insurance_History_1",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Insurance_History_2",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Insurance_History_3",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Insurance_History_4",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Insurance_History_5",
+   "familia": "Insurance_History",
+   "tipo": "contínua",
+   "ausente": 0.42655355338497813,
+   "valores": 1925
+  },
+  {
+   "coluna": "Insurance_History_7",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Insurance_History_8",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Insurance_History_9",
+   "familia": "Insurance_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Family_Hist_1",
+   "familia": "Family_Hist",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Family_Hist_2",
+   "familia": "Family_Hist",
+   "tipo": "contínua",
+   "ausente": 0.4828014482990906,
+   "valores": 68
+  },
+  {
+   "coluna": "Family_Hist_3",
+   "familia": "Family_Hist",
+   "tipo": "contínua",
+   "ausente": 0.5764356685752778,
+   "valores": 88
+  },
+  {
+   "coluna": "Family_Hist_4",
+   "familia": "Family_Hist",
+   "tipo": "contínua",
+   "ausente": 0.3224570562478949,
+   "valores": 68
+  },
+  {
+   "coluna": "Family_Hist_5",
+   "familia": "Family_Hist",
+   "tipo": "contínua",
+   "ausente": 0.7043617379589088,
+   "valores": 89
+  },
+  {
+   "coluna": "Medical_History_1",
+   "familia": "Medical_History",
+   "tipo": "discreta",
+   "ausente": 0.14889272482317278,
+   "valores": 163
+  },
+  {
+   "coluna": "Medical_History_2",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 551
+  },
+  {
+   "coluna": "Medical_History_3",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_4",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_History_5",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_6",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_7",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_8",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_9",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_10",
+   "familia": "Medical_History",
+   "tipo": "discreta",
+   "ausente": 0.9907376220949815,
+   "valores": 96
+  },
+  {
+   "coluna": "Medical_History_11",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_12",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_13",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_14",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_15",
+   "familia": "Medical_History",
+   "tipo": "discreta",
+   "ausente": 0.750526271471876,
+   "valores": 241
+  },
+  {
+   "coluna": "Medical_History_16",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_History_17",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_18",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_19",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_20",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_21",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_22",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_History_23",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_24",
+   "familia": "Medical_History",
+   "tipo": "discreta",
+   "ausente": 0.9362579993263725,
+   "valores": 215
+  },
+  {
+   "coluna": "Medical_History_25",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_26",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_27",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_28",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_29",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_30",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_31",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_32",
+   "familia": "Medical_History",
+   "tipo": "discreta",
+   "ausente": 0.9814752441899629,
+   "valores": 81
+  },
+  {
+   "coluna": "Medical_History_33",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_History_34",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_35",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_36",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_37",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_38",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_History_39",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_40",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_History_41",
+   "familia": "Medical_History",
+   "tipo": "categórica",
+   "ausente": 0.0,
+   "valores": 3
+  },
+  {
+   "coluna": "Medical_Keyword_1",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_2",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_3",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_4",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_5",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_6",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_7",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_8",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_9",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_10",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_11",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_12",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_13",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_14",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_15",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_16",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_17",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_18",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_19",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_20",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_21",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_22",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_23",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_24",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_25",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_26",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_27",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_28",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_29",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_30",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_31",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_32",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_33",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_34",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_35",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_36",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_37",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_38",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_39",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_40",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_41",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_42",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_43",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_44",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_45",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_46",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_47",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  },
+  {
+   "coluna": "Medical_Keyword_48",
+   "familia": "Medical_Keyword",
+   "tipo": "keyword",
+   "ausente": 0.0,
+   "valores": 2
+  }
+ ],
+ "ausentes": [
+  {
+   "coluna": "Medical_History_10",
+   "ausente": 0.9907376220949815,
+   "n_ausente": 47064,
+   "n_preenchida": 440,
+   "dist_ausente": [
+    0.102562,
+    0.110084,
+    0.016956,
+    0.024159,
+    0.090706,
+    0.187702,
+    0.136665,
+    0.331166
+   ],
+   "dist_preenchida": [
+    0.186364,
+    0.138636,
+    0.018182,
+    0.015909,
+    0.1,
+    0.340909,
+    0.084091,
+    0.115909
+   ],
+   "tvd_pp": 27.608054023148366,
+   "maior_classe": 8,
+   "maior_pp": 21.525698082301858
+  },
+  {
+   "coluna": "Medical_History_32",
+   "ausente": 0.9814752441899629,
+   "n_ausente": 46624,
+   "n_preenchida": 880,
+   "dist_ausente": [
+    0.10278,
+    0.110029,
+    0.016365,
+    0.023185,
+    0.090876,
+    0.183425,
+    0.138341,
+    0.334999
+   ],
+   "dist_preenchida": [
+    0.132955,
+    0.127273,
+    0.048864,
+    0.071591,
+    0.086364,
+    0.490909,
+    0.021591,
+    0.020455
+   ],
+   "tvd_pp": 43.58067635864479,
+   "maior_classe": 8,
+   "maior_pp": 31.454459661820678
+  },
+  {
+   "coluna": "Medical_History_24",
+   "ausente": 0.9362579993263725,
+   "n_ausente": 44476,
+   "n_preenchida": 3028,
+   "dist_ausente": [
+    0.102707,
+    0.108373,
+    0.016481,
+    0.023788,
+    0.090498,
+    0.181109,
+    0.1374,
+    0.339644
+   ],
+   "dist_preenchida": [
+    0.112616,
+    0.139366,
+    0.024108,
+    0.028402,
+    0.095112,
+    0.306803,
+    0.11823,
+    0.175363
+   ],
+   "tvd_pp": 18.34506681233867,
+   "maior_classe": 8,
+   "maior_pp": 16.428057677463798
+  },
+  {
+   "coluna": "Medical_History_15",
+   "ausente": 0.750526271471876,
+   "n_ausente": 35653,
+   "n_preenchida": 11851,
+   "dist_ausente": [
+    0.087482,
+    0.101787,
+    0.002608,
+    0.003254,
+    0.094242,
+    0.183042,
+    0.144812,
+    0.382773
+   ],
+   "dist_preenchida": [
+    0.151042,
+    0.136107,
+    0.060164,
+    0.086744,
+    0.080415,
+    0.207409,
+    0.110202,
+    0.167918
+   ],
+   "tvd_pp": 26.329191051324287,
+   "maior_classe": 8,
+   "maior_pp": 21.485451906114722
+  },
+  {
+   "coluna": "Family_Hist_5",
+   "ausente": 0.7043617379589088,
+   "n_ausente": 33460,
+   "n_preenchida": 14044,
+   "dist_ausente": [
+    0.079677,
+    0.096952,
+    0.017693,
+    0.026659,
+    0.087717,
+    0.187059,
+    0.124836,
+    0.379408
+   ],
+   "dist_preenchida": [
+    0.159712,
+    0.142267,
+    0.015238,
+    0.017944,
+    0.09812,
+    0.194033,
+    0.163201,
+    0.209484
+   ],
+   "tvd_pp": 18.10938059412966,
+   "maior_classe": 8,
+   "maior_pp": 16.99237712982322
+  },
+  {
+   "coluna": "Family_Hist_3",
+   "ausente": 0.5764356685752778,
+   "n_ausente": 27383,
+   "n_preenchida": 20121,
+   "dist_ausente": [
+    0.078114,
+    0.091005,
+    0.017931,
+    0.028302,
+    0.089216,
+    0.17898,
+    0.119965,
+    0.396487
+   ],
+   "dist_preenchida": [
+    0.137667,
+    0.136673,
+    0.015655,
+    0.018339,
+    0.092938,
+    0.202922,
+    0.158243,
+    0.237563
+   ],
+   "tvd_pp": 17.11628560585371,
+   "maior_classe": 8,
+   "maior_pp": 15.89241260261842
+  },
+  {
+   "coluna": "Family_Hist_2",
+   "ausente": 0.4828014482990906,
+   "n_ausente": 22935,
+   "n_preenchida": 24569,
+   "dist_ausente": [
+    0.139525,
+    0.135644,
+    0.01622,
+    0.019359,
+    0.097842,
+    0.197471,
+    0.152867,
+    0.241073
+   ],
+   "dist_preenchida": [
+    0.069559,
+    0.086735,
+    0.017665,
+    0.028491,
+    0.084212,
+    0.181326,
+    0.120599,
+    0.411413
+   ],
+   "tvd_pp": 18.09170744578322,
+   "maior_classe": 8,
+   "maior_pp": -17.03401594436416
+  },
+  {
+   "coluna": "Insurance_History_5",
+   "ausente": 0.42655355338497813,
+   "n_ausente": 20263,
+   "n_preenchida": 27241,
+   "dist_ausente": [
+    0.111829,
+    0.108276,
+    0.022701,
+    0.027834,
+    0.092829,
+    0.170755,
+    0.114001,
+    0.351774
+   ],
+   "dist_preenchida": [
+    0.097023,
+    0.11189,
+    0.012701,
+    0.021291,
+    0.089277,
+    0.202783,
+    0.152674,
+    0.31236
+   ],
+   "tvd_pp": 7.431537967986316,
+   "maior_classe": 8,
+   "maior_pp": 3.94141241492334
+  },
+  {
+   "coluna": "Family_Hist_4",
+   "ausente": 0.3224570562478949,
+   "n_ausente": 15318,
+   "n_preenchida": 32186,
+   "dist_ausente": [
+    0.159551,
+    0.141206,
+    0.015668,
+    0.018671,
+    0.099295,
+    0.193171,
+    0.159224,
+    0.213213
+   ],
+   "dist_preenchida": [
+    0.076586,
+    0.095663,
+    0.017585,
+    0.026658,
+    0.086746,
+    0.187193,
+    0.12521,
+    0.38436
+   ],
+   "tvd_pp": 18.105059825467563,
+   "maior_classe": 8,
+   "maior_pp": -17.11464462660635
+  },
+  {
+   "coluna": "Employment_Info_6",
+   "ausente": 0.18160575951498822,
+   "n_ausente": 8627,
+   "n_preenchida": 38877,
+   "dist_ausente": [
+    0.106062,
+    0.108265,
+    0.020169,
+    0.031529,
+    0.11209,
+    0.154631,
+    0.129014,
+    0.33824
+   ],
+   "dist_preenchida": [
+    0.102734,
+    0.110811,
+    0.016256,
+    0.02243,
+    0.086066,
+    0.196774,
+    0.137768,
+    0.32716
+   ],
+   "tvd_pp": 5.344417119890968,
+   "maior_classe": 6,
+   "maior_pp": -4.214363222551373
+  },
+  {
+   "coluna": "Medical_History_1",
+   "ausente": 0.14889272482317278,
+   "n_ausente": 7073,
+   "n_preenchida": 40431,
+   "dist_ausente": [
+    0.079457,
+    0.077902,
+    0.02757,
+    0.035204,
+    0.087799,
+    0.193836,
+    0.110137,
+    0.388096
+   ],
+   "dist_preenchida": [
+    0.107517,
+    0.116025,
+    0.015112,
+    0.022136,
+    0.091316,
+    0.188296,
+    0.140734,
+    0.318864
+   ],
+   "tvd_pp": 10.02962239231254,
+   "maior_classe": 8,
+   "maior_pp": 6.9231336883466055
+  },
+  {
+   "coluna": "Employment_Info_4",
+   "ausente": 0.11363253620747726,
+   "n_ausente": 5398,
+   "n_preenchida": 42106,
+   "dist_ausente": [
+    0.114302,
+    0.10189,
+    0.013338,
+    0.02223,
+    0.082253,
+    0.256762,
+    0.130048,
+    0.279177
+   ],
+   "dist_preenchida": [
+    0.101933,
+    0.111433,
+    0.017432,
+    0.02432,
+    0.091887,
+    0.180449,
+    0.136964,
+    0.335582
+   ],
+   "tvd_pp": 8.868079849358468,
+   "maior_classe": 6,
+   "maior_pp": 7.631242147964149
+  },
+  {
+   "coluna": "Employment_Info_1",
+   "ausente": 0.0002526103065005052,
+   "n_ausente": 12,
+   "n_preenchida": 47492,
+   "dist_ausente": [
+    0.75,
+    0.0,
+    0.0,
+    0.0,
+    0.0,
+    0.25,
+    0.0,
+    0.0
+   ],
+   "dist_preenchida": [
+    0.103175,
+    0.110376,
+    0.016971,
+    0.024088,
+    0.090815,
+    0.189106,
+    0.136212,
+    0.329255
+   ],
+   "tvd_pp": 70.77191948117579,
+   "maior_classe": 1,
+   "maior_pp": 64.68247283753054
+  }
+ ],
+ "numericas": {
+  "BMI": {
+   "1": [
+    0.410825399,
+    0.483029815,
+    0.58127899
+   ],
+   "2": [
+    0.428780429,
+    0.510582282,
+    0.645438129
+   ],
+   "3": [
+    0.41519885425,
+    0.507347387,
+    0.6084975375
+   ],
+   "4": [
+    0.36264306,
+    0.4196545055,
+    0.471025671
+   ],
+   "5": [
+    0.477256225,
+    0.590962511,
+    0.660244475
+   ],
+   "6": [
+    0.421245792,
+    0.491490584,
+    0.560018529
+   ],
+   "7": [
+    0.411369662,
+    0.469854187,
+    0.522352594
+   ],
+   "8": [
+    0.344015763,
+    0.394874563,
+    0.445168852
+   ]
+  },
+  "Wt": {
+   "1": [
+    0.248953975,
+    0.309623431,
+    0.372384937
+   ],
+   "2": [
+    0.267782427,
+    0.330543933,
+    0.414225941
+   ],
+   "3": [
+    0.257322176,
+    0.315899582,
+    0.382845188
+   ],
+   "4": [
+    0.215481172,
+    0.257322176,
+    0.309623431
+   ],
+   "5": [
+    0.288702929,
+    0.351464435,
+    0.414225941
+   ],
+   "6": [
+    0.267782427,
+    0.309623431,
+    0.361924686
+   ],
+   "7": [
+    0.246861925,
+    0.288702929,
+    0.334728033
+   ],
+   "8": [
+    0.194560669,
+    0.236401674,
+    0.284518828
+   ]
+  },
+  "Ins_Age": {
+   "1": [
+    0.343283582,
+    0.52238806,
+    0.656716418
+   ],
+   "2": [
+    0.313432836,
+    0.47761194,
+    0.611940299
+   ],
+   "3": [
+    0.194029851,
+    0.343283582,
+    0.507462687
+   ],
+   "4": [
+    0.208955224,
+    0.343283582,
+    0.47761194
+   ],
+   "5": [
+    0.23880597,
+    0.402985075,
+    0.567164179
+   ],
+   "6": [
+    0.268656716,
+    0.432835821,
+    0.567164179
+   ],
+   "7": [
+    0.28358209,
+    0.447761194,
+    0.582089552
+   ],
+   "8": [
+    0.194029851,
+    0.313432836,
+    0.492537313
+   ]
+  },
+  "Ht": {
+   "1": [
+    0.654545455,
+    0.709090909,
+    0.763636364
+   ],
+   "2": [
+    0.654545455,
+    0.727272727,
+    0.763636364
+   ],
+   "3": [
+    0.654545455,
+    0.727272727,
+    0.781818182
+   ],
+   "4": [
+    0.654545455,
+    0.709090909,
+    0.763636364
+   ],
+   "5": [
+    0.654545455,
+    0.709090909,
+    0.763636364
+   ],
+   "6": [
+    0.672727273,
+    0.727272727,
+    0.781818182
+   ],
+   "7": [
+    0.654545455,
+    0.709090909,
+    0.763636364
+   ],
+   "8": [
+    0.636363636,
+    0.690909091,
+    0.745454545
+   ]
+  }
+ },
+ "keywords": {
+  "sem_nenhuma": 0.3960508588750421,
+  "media_por_classe": [
+   2.148502750050927,
+   1.9336131247615413,
+   1.2617866004962779,
+   0.9493006993006993,
+   1.428703918386274,
+   1.3634238646482635,
+   1.2952542896892874,
+   0.6726993668862313
+  ],
+  "alguma_por_classe": [
+   0.8125891220207782,
+   0.7754673788630294,
+   0.6674937965260546,
+   0.5568181818181818,
+   0.6587062369580339,
+   0.6563891362422084,
+   0.6432215180089659,
+   0.41964571209311247
+  ],
+  "por_contagem": [
+   {
+    "faixa": "0",
+    "n": 18814,
+    "dist": [
+     0.0489,
+     0.0626,
+     0.0142,
+     0.0269,
+     0.0782,
+     0.1641,
+     0.1227,
+     0.4824
+    ]
+   },
+   {
+    "faixa": "1",
+    "n": 12871,
+    "dist": [
+     0.0914,
+     0.1035,
+     0.021,
+     0.0269,
+     0.0938,
+     0.2041,
+     0.1465,
+     0.3129
+    ]
+   },
+   {
+    "faixa": "2",
+    "n": 7572,
+    "dist": [
+     0.1432,
+     0.1412,
+     0.0201,
+     0.0248,
+     0.0969,
+     0.2076,
+     0.1539,
+     0.2124
+    ]
+   },
+   {
+    "faixa": "3",
+    "n": 4191,
+    "dist": [
+     0.1763,
+     0.1823,
+     0.0155,
+     0.0153,
+     0.1081,
+     0.2121,
+     0.1465,
+     0.1439
+    ]
+   },
+   {
+    "faixa": "4",
+    "n": 2170,
+    "dist": [
+     0.2101,
+     0.2129,
+     0.0124,
+     0.012,
+     0.1124,
+     0.2134,
+     0.1318,
+     0.0949
+    ]
+   },
+   {
+    "faixa": "5+",
+    "n": 1886,
+    "dist": [
+     0.2826,
+     0.2322,
+     0.0127,
+     0.0069,
+     0.1076,
+     0.1835,
+     0.1119,
+     0.0626
+    ]
+   }
+  ]
+ },
+ "informacao_mutua": [
+  {
+   "coluna": "BMI",
+   "tipo": "contínua",
+   "mi": 0.1982335093163275,
+   "mi_bruto": 0.1989169421267215,
+   "mi_acaso": 0.0006834328103940147
+  },
+  {
+   "coluna": "Medical_History_15",
+   "tipo": "discreta",
+   "mi": 0.14479081147801343,
+   "mi_bruto": 0.14553439468056864,
+   "mi_acaso": 0.0007435832025552252
+  },
+  {
+   "coluna": "Wt",
+   "tipo": "contínua",
+   "mi": 0.1389772676369388,
+   "mi_bruto": 0.13962252052304985,
+   "mi_acaso": 0.000645252886111055
+  },
+  {
+   "coluna": "Medical_Keyword_15",
+   "tipo": "keyword",
+   "mi": 0.075694297125694,
+   "mi_bruto": 0.07577297854310608,
+   "mi_acaso": 7.868141741207793e-05
+  },
+  {
+   "coluna": "Medical_History_23",
+   "tipo": "categórica",
+   "mi": 0.07507657952055355,
+   "mi_bruto": 0.07519198162516921,
+   "mi_acaso": 0.00011540210461566049
+  },
+  {
+   "coluna": "Medical_History_4",
+   "tipo": "categórica",
+   "mi": 0.07505102584622626,
+   "mi_bruto": 0.07511371430699204,
+   "mi_acaso": 6.268846076577729e-05
+  },
+  {
+   "coluna": "Product_Info_2",
+   "tipo": "categórica",
+   "mi": 0.06756354922638548,
+   "mi_bruto": 0.0688818940048909,
+   "mi_acaso": 0.0013183447785054302
+  },
+  {
+   "coluna": "Product_Info_4",
+   "tipo": "contínua",
+   "mi": 0.044231485027336655,
+   "mi_bruto": 0.04486528493871197,
+   "mi_acaso": 0.0006337999113753096
+  },
+  {
+   "coluna": "Medical_Keyword_3",
+   "tipo": "keyword",
+   "mi": 0.0384492570124754,
+   "mi_bruto": 0.03851002771670242,
+   "mi_acaso": 6.077070422701881e-05
+  },
+  {
+   "coluna": "Ins_Age",
+   "tipo": "contínua",
+   "mi": 0.03774389857456316,
+   "mi_bruto": 0.03840900134012135,
+   "mi_acaso": 0.0006651027655581969
+  },
+  {
+   "coluna": "Family_Hist_4",
+   "tipo": "contínua",
+   "mi": 0.02963365493209808,
+   "mi_bruto": 0.03041329668325611,
+   "mi_acaso": 0.0007796417511580281
+  },
+  {
+   "coluna": "Medical_History_39",
+   "tipo": "categórica",
+   "mi": 0.02647448645602338,
+   "mi_bruto": 0.026586696670978006,
+   "mi_acaso": 0.00011221021495462478
+  },
+  {
+   "coluna": "Family_Hist_2",
+   "tipo": "contínua",
+   "mi": 0.026267222886951935,
+   "mi_bruto": 0.027038342736135833,
+   "mi_acaso": 0.0007711198491838973
+  },
+  {
+   "coluna": "Medical_History_2",
+   "tipo": "categórica",
+   "mi": 0.026054120127383014,
+   "mi_bruto": 0.05940576514526776,
+   "mi_acaso": 0.03335164501788475
+  },
+  {
+   "coluna": "InsuredInfo_6",
+   "tipo": "categórica",
+   "mi": 0.022205477687492276,
+   "mi_bruto": 0.022276417789354273,
+   "mi_acaso": 7.094010186199485e-05
+  },
+  {
+   "coluna": "Family_Hist_5",
+   "tipo": "contínua",
+   "mi": 0.02036237462924697,
+   "mi_bruto": 0.021113235911196196,
+   "mi_acaso": 0.0007508612819492264
+  },
+  {
+   "coluna": "Family_Hist_3",
+   "tipo": "contínua",
+   "mi": 0.019874849584128773,
+   "mi_bruto": 0.020594113043095177,
+   "mi_acaso": 0.0007192634589664027
+  },
+  {
+   "coluna": "Medical_History_1",
+   "tipo": "discreta",
+   "mi": 0.016203481071730023,
+   "mi_bruto": 0.016995740599968084,
+   "mi_acaso": 0.0007922595282380604
+  },
+  {
+   "coluna": "Medical_History_6",
+   "tipo": "categórica",
+   "mi": 0.015189078748088282,
+   "mi_bruto": 0.01528935621911256,
+   "mi_acaso": 0.00010027747102427709
+  },
+  {
+   "coluna": "Medical_Keyword_48",
+   "tipo": "keyword",
+   "mi": 0.015129807358726377,
+   "mi_bruto": 0.015187716165888845,
+   "mi_acaso": 5.79088071624683e-05
+  },
+  {
+   "coluna": "Ht",
+   "tipo": "contínua",
+   "mi": 0.013779108047386187,
+   "mi_bruto": 0.014430642890805655,
+   "mi_acaso": 0.0006515348434194689
+  },
+  {
+   "coluna": "Employment_Info_2",
+   "tipo": "categórica",
+   "mi": 0.01330023122857256,
+   "mi_bruto": 0.015483523459599876,
+   "mi_acaso": 0.0021832922310273165
+  },
+  {
+   "coluna": "Medical_History_32",
+   "tipo": "discreta",
+   "mi": 0.011932342029538903,
+   "mi_bruto": 0.012704339681034797,
+   "mi_acaso": 0.0007719976514958944
+  },
+  {
+   "coluna": "Medical_History_16",
+   "tipo": "categórica",
+   "mi": 0.011118259083716815,
+   "mi_bruto": 0.011210553412929229,
+   "mi_acaso": 9.229432921241358e-05
+  },
+  {
+   "coluna": "Insurance_History_5",
+   "tipo": "contínua",
+   "mi": 0.011097463308971661,
+   "mi_bruto": 0.011836866619635334,
+   "mi_acaso": 0.0007394033106636735
+  },
+  {
+   "coluna": "Medical_Keyword_25",
+   "tipo": "keyword",
+   "mi": 0.010114017934294344,
+   "mi_bruto": 0.010194780968389355,
+   "mi_acaso": 8.0763034095011e-05
+  },
+  {
+   "coluna": "Medical_Keyword_23",
+   "tipo": "keyword",
+   "mi": 0.010081213663371847,
+   "mi_bruto": 0.010159073392772633,
+   "mi_acaso": 7.785972940078631e-05
+  },
+  {
+   "coluna": "Medical_History_33",
+   "tipo": "categórica",
+   "mi": 0.010033924556461116,
+   "mi_bruto": 0.01011244559559964,
+   "mi_acaso": 7.852103913852355e-05
+  },
+  {
+   "coluna": "Medical_History_30",
+   "tipo": "categórica",
+   "mi": 0.00975021097927128,
+   "mi_bruto": 0.00987323839778663,
+   "mi_acaso": 0.00012302741851534778
+  },
+  {
+   "coluna": "Product_Info_3",
+   "tipo": "categórica",
+   "mi": 0.009032187549701693,
+   "mi_bruto": 0.01081053124404209,
+   "mi_acaso": 0.0017783436943403972
+  },
+  {
+   "coluna": "Medical_History_40",
+   "tipo": "categórica",
+   "mi": 0.008990740514063712,
+   "mi_bruto": 0.009109991383830571,
+   "mi_acaso": 0.00011925086976685812
+  },
+  {
+   "coluna": "Medical_History_24",
+   "tipo": "discreta",
+   "mi": 0.008972702287580143,
+   "mi_bruto": 0.009763598851061019,
+   "mi_acaso": 0.000790896563480876
+  },
+  {
+   "coluna": "Employment_Info_1",
+   "tipo": "contínua",
+   "mi": 0.008971465379135913,
+   "mi_bruto": 0.009708191897278914,
+   "mi_acaso": 0.0007367265181430006
+  },
+  {
+   "coluna": "Employment_Info_3",
+   "tipo": "categórica",
+   "mi": 0.008619278900226197,
+   "mi_bruto": 0.008719081530804938,
+   "mi_acaso": 9.980263057874107e-05
+  },
+  {
+   "coluna": "Medical_History_13",
+   "tipo": "categórica",
+   "mi": 0.008094345762733417,
+   "mi_bruto": 0.008211163560966909,
+   "mi_acaso": 0.00011681779823349124
+  },
+  {
+   "coluna": "Employment_Info_6",
+   "tipo": "contínua",
+   "mi": 0.0075020429804597746,
+   "mi_bruto": 0.008219125557342355,
+   "mi_acaso": 0.0007170825768825808
+  },
+  {
+   "coluna": "Insurance_History_2",
+   "tipo": "categórica",
+   "mi": 0.007124407215148921,
+   "mi_bruto": 0.007227005482063542,
+   "mi_acaso": 0.00010259826691462012
+  },
+  {
+   "coluna": "Family_Hist_1",
+   "tipo": "categórica",
+   "mi": 0.006699636984339571,
+   "mi_bruto": 0.006847867152735425,
+   "mi_acaso": 0.00014823016839585396
+  },
+  {
+   "coluna": "InsuredInfo_1",
+   "tipo": "categórica",
+   "mi": 0.0063688551290550744,
+   "mi_bruto": 0.0065350885676895235,
+   "mi_acaso": 0.00016623343863444892
+  },
+  {
+   "coluna": "Medical_Keyword_38",
+   "tipo": "keyword",
+   "mi": 0.005812950765699622,
+   "mi_bruto": 0.005878338292852476,
+   "mi_acaso": 6.538752715285461e-05
+  },
+  {
+   "coluna": "InsuredInfo_7",
+   "tipo": "categórica",
+   "mi": 0.005401810073577705,
+   "mi_bruto": 0.005463982366737948,
+   "mi_acaso": 6.217229316024354e-05
+  },
+  {
+   "coluna": "InsuredInfo_2",
+   "tipo": "categórica",
+   "mi": 0.005111990023588097,
+   "mi_bruto": 0.005179449481696934,
+   "mi_acaso": 6.745945810883681e-05
+  },
+  {
+   "coluna": "Medical_History_28",
+   "tipo": "categórica",
+   "mi": 0.004870747591489785,
+   "mi_bruto": 0.004993649800254483,
+   "mi_acaso": 0.0001229022087646978
+  },
+  {
+   "coluna": "Medical_History_18",
+   "tipo": "categórica",
+   "mi": 0.004678187885780894,
+   "mi_bruto": 0.004825027350942189,
+   "mi_acaso": 0.00014683946516129466
+  },
+  {
+   "coluna": "Medical_History_29",
+   "tipo": "categórica",
+   "mi": 0.004677867282877438,
+   "mi_bruto": 0.004818191657271173,
+   "mi_acaso": 0.0001403243743937348
+  },
+  {
+   "coluna": "InsuredInfo_5",
+   "tipo": "categórica",
+   "mi": 0.00458961588076664,
+   "mi_bruto": 0.004668583513395214,
+   "mi_acaso": 7.896763262857402e-05
+  },
+  {
+   "coluna": "Medical_Keyword_1",
+   "tipo": "keyword",
+   "mi": 0.004576372544418233,
+   "mi_bruto": 0.004647841389852261,
+   "mi_acaso": 7.146884543402859e-05
+  },
+  {
+   "coluna": "Employment_Info_4",
+   "tipo": "contínua",
+   "mi": 0.004402929819906446,
+   "mi_bruto": 0.005141353276177013,
+   "mi_acaso": 0.0007384234562705667
+  },
+  {
+   "coluna": "Insurance_History_8",
+   "tipo": "categórica",
+   "mi": 0.004192294045758941,
+   "mi_bruto": 0.004344621765522286,
+   "mi_acaso": 0.00015232771976334477
+  },
+  {
+   "coluna": "Insurance_History_7",
+   "tipo": "categórica",
+   "mi": 0.004153900204962125,
+   "mi_bruto": 0.004312476145017979,
+   "mi_acaso": 0.0001585759400558547
+  },
+  {
+   "coluna": "Insurance_History_4",
+   "tipo": "categórica",
+   "mi": 0.00414766892787225,
+   "mi_bruto": 0.004297000176096523,
+   "mi_acaso": 0.00014933124822427352
+  },
+  {
+   "coluna": "Employment_Info_5",
+   "tipo": "categórica",
+   "mi": 0.004045032579997233,
+   "mi_bruto": 0.004114506942300262,
+   "mi_acaso": 6.947436230302908e-05
+  },
+  {
+   "coluna": "Medical_Keyword_42",
+   "tipo": "keyword",
+   "mi": 0.004040370415916681,
+   "mi_bruto": 0.0041146059344054865,
+   "mi_acaso": 7.423551848880535e-05
+  },
+  {
+   "coluna": "Medical_Keyword_24",
+   "tipo": "keyword",
+   "mi": 0.0038123194317956836,
+   "mi_bruto": 0.003885531190332062,
+   "mi_acaso": 7.321175853637816e-05
+  },
+  {
+   "coluna": "Insurance_History_9",
+   "tipo": "categórica",
+   "mi": 0.0037918298328366517,
+   "mi_bruto": 0.003935274758518208,
+   "mi_acaso": 0.0001434449256815564
+  },
+  {
+   "coluna": "Insurance_History_3",
+   "tipo": "categórica",
+   "mi": 0.003720428405663541,
+   "mi_bruto": 0.0038417280264612425,
+   "mi_acaso": 0.00012129962079770157
+  },
+  {
+   "coluna": "InsuredInfo_3",
+   "tipo": "categórica",
+   "mi": 0.003386816226117929,
+   "mi_bruto": 0.004148415139829867,
+   "mi_acaso": 0.0007615989137119382
+  },
+  {
+   "coluna": "Medical_Keyword_37",
+   "tipo": "keyword",
+   "mi": 0.0033168221205917684,
+   "mi_bruto": 0.00338882441553481,
+   "mi_acaso": 7.200229494304165e-05
+  },
+  {
+   "coluna": "Medical_History_27",
+   "tipo": "categórica",
+   "mi": 0.0032852862790730022,
+   "mi_bruto": 0.003429787588728266,
+   "mi_acaso": 0.00014450130965526386
+  },
+  {
+   "coluna": "Medical_History_8",
+   "tipo": "categórica",
+   "mi": 0.0031462717289704022,
+   "mi_bruto": 0.0032816519168919578,
+   "mi_acaso": 0.00013538018792155575
+  },
+  {
+   "coluna": "Medical_History_9",
+   "tipo": "categórica",
+   "mi": 0.003009333046787447,
+   "mi_bruto": 0.0031391148253445927,
+   "mi_acaso": 0.0001297817785571456
+  },
+  {
+   "coluna": "Medical_History_17",
+   "tipo": "categórica",
+   "mi": 0.0029977301185497188,
+   "mi_bruto": 0.0031051719173212796,
+   "mi_acaso": 0.00010744179877156075
+  },
+  {
+   "coluna": "Medical_History_20",
+   "tipo": "categórica",
+   "mi": 0.002922647258016081,
+   "mi_bruto": 0.0030254887523745353,
+   "mi_acaso": 0.00010284149435845424
+  },
+  {
+   "coluna": "Medical_History_5",
+   "tipo": "categórica",
+   "mi": 0.002860940260990076,
+   "mi_bruto": 0.002978474624419977,
+   "mi_acaso": 0.00011753436342990121
+  },
+  {
+   "coluna": "Medical_Keyword_40",
+   "tipo": "keyword",
+   "mi": 0.0026972951145735535,
+   "mi_bruto": 0.002771363334833802,
+   "mi_acaso": 7.406822026024857e-05
+  },
+  {
+   "coluna": "Medical_History_12",
+   "tipo": "categórica",
+   "mi": 0.0026924696914924382,
+   "mi_bruto": 0.0028195365815524144,
+   "mi_acaso": 0.00012706689005997625
+  },
+  {
+   "coluna": "Medical_History_7",
+   "tipo": "categórica",
+   "mi": 0.002555545178640338,
+   "mi_bruto": 0.0026910868665658916,
+   "mi_acaso": 0.00013554168792555382
+  },
+  {
+   "coluna": "Medical_History_10",
+   "tipo": "discreta",
+   "mi": 0.0024341174929297282,
+   "mi_bruto": 0.0032456409960179775,
+   "mi_acaso": 0.0008115235030882491
+  },
+  {
+   "coluna": "Insurance_History_1",
+   "tipo": "categórica",
+   "mi": 0.002428747317864987,
+   "mi_bruto": 0.002511955119911643,
+   "mi_acaso": 8.320780204665586e-05
+  },
+  {
+   "coluna": "Medical_Keyword_10",
+   "tipo": "keyword",
+   "mi": 0.002268209148926031,
+   "mi_bruto": 0.0023471354570280783,
+   "mi_acaso": 7.892630810204748e-05
+  },
+  {
+   "coluna": "Medical_Keyword_22",
+   "tipo": "keyword",
+   "mi": 0.0022529749325608276,
+   "mi_bruto": 0.0023200894966816316,
+   "mi_acaso": 6.71145641208039e-05
+  },
+  {
+   "coluna": "Medical_Keyword_35",
+   "tipo": "keyword",
+   "mi": 0.0019373530807474512,
+   "mi_bruto": 0.00201942276782455,
+   "mi_acaso": 8.206968707709868e-05
+  },
+  {
+   "coluna": "Medical_Keyword_46",
+   "tipo": "keyword",
+   "mi": 0.0019182888210027575,
+   "mi_bruto": 0.0019895563916859666,
+   "mi_acaso": 7.126757068320912e-05
+  },
+  {
+   "coluna": "Medical_Keyword_47",
+   "tipo": "keyword",
+   "mi": 0.0018737035223417306,
+   "mi_bruto": 0.001935844431348497,
+   "mi_acaso": 6.21409090067663e-05
+  },
+  {
+   "coluna": "Medical_History_11",
+   "tipo": "categórica",
+   "mi": 0.001842591134258359,
+   "mi_bruto": 0.0020112159486124458,
+   "mi_acaso": 0.00016862481435408672
+  },
+  {
+   "coluna": "Medical_History_41",
+   "tipo": "categórica",
+   "mi": 0.0018090859681921237,
+   "mi_bruto": 0.0019185044833723293,
+   "mi_acaso": 0.00010941851518020552
+  },
+  {
+   "coluna": "Medical_Keyword_33",
+   "tipo": "keyword",
+   "mi": 0.0017576082017712776,
+   "mi_bruto": 0.001832153033228242,
+   "mi_acaso": 7.454483145696445e-05
+  },
+  {
+   "coluna": "Medical_History_3",
+   "tipo": "categórica",
+   "mi": 0.0017460939082731338,
+   "mi_bruto": 0.0018731935087335447,
+   "mi_acaso": 0.00012709960046041092
+  },
+  {
+   "coluna": "Medical_Keyword_43",
+   "tipo": "keyword",
+   "mi": 0.0016533606374309483,
+   "mi_bruto": 0.001734149901440391,
+   "mi_acaso": 8.078926400944265e-05
+  },
+  {
+   "coluna": "Medical_History_38",
+   "tipo": "categórica",
+   "mi": 0.0015675945440031076,
+   "mi_bruto": 0.0016539262365660606,
+   "mi_acaso": 8.63316925629529e-05
+  },
+  {
+   "coluna": "Medical_History_21",
+   "tipo": "categórica",
+   "mi": 0.0015292938252298041,
+   "mi_bruto": 0.001653924129041946,
+   "mi_acaso": 0.00012463030381214176
+  },
+  {
+   "coluna": "Medical_History_19",
+   "tipo": "categórica",
+   "mi": 0.0014368353612156288,
+   "mi_bruto": 0.0015798042276544582,
+   "mi_acaso": 0.0001429688664388293
+  },
+  {
+   "coluna": "Medical_Keyword_16",
+   "tipo": "keyword",
+   "mi": 0.0012921904684069568,
+   "mi_bruto": 0.0013639130337324728,
+   "mi_acaso": 7.172256532551595e-05
+  },
+  {
+   "coluna": "Medical_Keyword_31",
+   "tipo": "keyword",
+   "mi": 0.001252738926633614,
+   "mi_bruto": 0.0013209714735458325,
+   "mi_acaso": 6.82325469122185e-05
+  },
+  {
+   "coluna": "Medical_Keyword_27",
+   "tipo": "keyword",
+   "mi": 0.0011613269611740877,
+   "mi_bruto": 0.0012563368152799675,
+   "mi_acaso": 9.500985410587992e-05
+  },
+  {
+   "coluna": "Medical_History_34",
+   "tipo": "categórica",
+   "mi": 0.0011098754243563833,
+   "mi_bruto": 0.0012491092628002303,
+   "mi_acaso": 0.000139233838443847
+  },
+  {
+   "coluna": "Medical_History_31",
+   "tipo": "categórica",
+   "mi": 0.0010986831065384248,
+   "mi_bruto": 0.0012159575040613204,
+   "mi_acaso": 0.0001172743975228955
+  },
+  {
+   "coluna": "Medical_History_22",
+   "tipo": "categórica",
+   "mi": 0.0010940577813753707,
+   "mi_bruto": 0.001173625572122231,
+   "mi_acaso": 7.956779074686043e-05
+  },
+  {
+   "coluna": "Medical_History_35",
+   "tipo": "categórica",
+   "mi": 0.0010642434225833473,
+   "mi_bruto": 0.0011797685997648674,
+   "mi_acaso": 0.00011552517718152007
+  },
+  {
+   "coluna": "Product_Info_1",
+   "tipo": "categórica",
+   "mi": 0.0010019079233187088,
+   "mi_bruto": 0.0010759560693754206,
+   "mi_acaso": 7.404814605671176e-05
+  },
+  {
+   "coluna": "InsuredInfo_4",
+   "tipo": "categórica",
+   "mi": 0.0009700514521096218,
+   "mi_bruto": 0.0010229335485682537,
+   "mi_acaso": 5.288209645863196e-05
+  },
+  {
+   "coluna": "Medical_Keyword_30",
+   "tipo": "keyword",
+   "mi": 0.0009251436995953041,
+   "mi_bruto": 0.000995743282164006,
+   "mi_acaso": 7.059958256870192e-05
+  },
+  {
+   "coluna": "Product_Info_6",
+   "tipo": "categórica",
+   "mi": 0.0008690835406598092,
+   "mi_bruto": 0.0009453137513948909,
+   "mi_acaso": 7.623021073508171e-05
+  },
+  {
+   "coluna": "Medical_Keyword_4",
+   "tipo": "keyword",
+   "mi": 0.0007991477149442588,
+   "mi_bruto": 0.000866103508215396,
+   "mi_acaso": 6.69557932711372e-05
+  },
+  {
+   "coluna": "Medical_Keyword_36",
+   "tipo": "keyword",
+   "mi": 0.0007287353032571811,
+   "mi_bruto": 0.0008019662732742381,
+   "mi_acaso": 7.323097001705704e-05
+  },
+  {
+   "coluna": "Medical_Keyword_9",
+   "tipo": "keyword",
+   "mi": 0.0007278456508214773,
+   "mi_bruto": 0.0008004815042326524,
+   "mi_acaso": 7.26358534111751e-05
+  },
+  {
+   "coluna": "Medical_History_36",
+   "tipo": "categórica",
+   "mi": 0.000718536558392182,
+   "mi_bruto": 0.000859868993226918,
+   "mi_acaso": 0.00014133243483473602
+  },
+  {
+   "coluna": "Medical_History_26",
+   "tipo": "categórica",
+   "mi": 0.0006976424040298139,
+   "mi_bruto": 0.0008359282606932682,
+   "mi_acaso": 0.00013828585666345427
+  },
+  {
+   "coluna": "Medical_Keyword_19",
+   "tipo": "keyword",
+   "mi": 0.0006910440355929845,
+   "mi_bruto": 0.0007522536782812723,
+   "mi_acaso": 6.120964268828778e-05
+  },
+  {
+   "coluna": "Medical_History_14",
+   "tipo": "categórica",
+   "mi": 0.0006150997595185724,
+   "mi_bruto": 0.0007619284337041676,
+   "mi_acaso": 0.00014682867418559518
+  },
+  {
+   "coluna": "Medical_Keyword_18",
+   "tipo": "keyword",
+   "mi": 0.000605993020366132,
+   "mi_bruto": 0.000686605711011675,
+   "mi_acaso": 8.061269064554288e-05
+  },
+  {
+   "coluna": "Medical_Keyword_34",
+   "tipo": "keyword",
+   "mi": 0.0006048128554006737,
+   "mi_bruto": 0.0006910271995017462,
+   "mi_acaso": 8.621434410107244e-05
+  },
+  {
+   "coluna": "Medical_History_25",
+   "tipo": "categórica",
+   "mi": 0.000595821314969724,
+   "mi_bruto": 0.0007494100877351744,
+   "mi_acaso": 0.00015358877276545045
+  },
+  {
+   "coluna": "Medical_Keyword_13",
+   "tipo": "keyword",
+   "mi": 0.0005735546016077667,
+   "mi_bruto": 0.000641843452417467,
+   "mi_acaso": 6.828885080970023e-05
+  },
+  {
+   "coluna": "Medical_Keyword_12",
+   "tipo": "keyword",
+   "mi": 0.0005628980713933165,
+   "mi_bruto": 0.0006346894618478225,
+   "mi_acaso": 7.179139045450597e-05
+  },
+  {
+   "coluna": "Medical_Keyword_28",
+   "tipo": "keyword",
+   "mi": 0.0005357903417094222,
+   "mi_bruto": 0.0006164276437035549,
+   "mi_acaso": 8.063730199413262e-05
+  },
+  {
+   "coluna": "Medical_History_37",
+   "tipo": "categórica",
+   "mi": 0.0005348538637464975,
+   "mi_bruto": 0.0006479101660618591,
+   "mi_acaso": 0.00011305630231536157
+  },
+  {
+   "coluna": "Medical_Keyword_14",
+   "tipo": "keyword",
+   "mi": 0.0004736925185044568,
+   "mi_bruto": 0.0005651569290974781,
+   "mi_acaso": 9.14644105930213e-05
+  },
+  {
+   "coluna": "Medical_Keyword_7",
+   "tipo": "keyword",
+   "mi": 0.00035032260937377233,
+   "mi_bruto": 0.00043173898358061255,
+   "mi_acaso": 8.141637420684022e-05
+  },
+  {
+   "coluna": "Product_Info_5",
+   "tipo": "categórica",
+   "mi": 0.00034782033865479,
+   "mi_bruto": 0.00042249742069565754,
+   "mi_acaso": 7.467708204086752e-05
+  },
+  {
+   "coluna": "Medical_Keyword_21",
+   "tipo": "keyword",
+   "mi": 0.00034366097631187333,
+   "mi_bruto": 0.00040769663399451843,
+   "mi_acaso": 6.403565768264511e-05
+  },
+  {
+   "coluna": "Medical_Keyword_11",
+   "tipo": "keyword",
+   "mi": 0.0003431232382558511,
+   "mi_bruto": 0.0004247415833396668,
+   "mi_acaso": 8.161834508381567e-05
+  },
+  {
+   "coluna": "Medical_Keyword_41",
+   "tipo": "keyword",
+   "mi": 0.0003158334561745256,
+   "mi_bruto": 0.0003793926679635227,
+   "mi_acaso": 6.355921178899707e-05
+  },
+  {
+   "coluna": "Medical_Keyword_17",
+   "tipo": "keyword",
+   "mi": 0.0002931691556171145,
+   "mi_bruto": 0.00035889778040964875,
+   "mi_acaso": 6.572862479253428e-05
+  },
+  {
+   "coluna": "Medical_Keyword_5",
+   "tipo": "keyword",
+   "mi": 0.00022771436589993086,
+   "mi_bruto": 0.00032419322602804537,
+   "mi_acaso": 9.64788601281145e-05
+  },
+  {
+   "coluna": "Medical_Keyword_29",
+   "tipo": "keyword",
+   "mi": 0.00021647391889417352,
+   "mi_bruto": 0.00030139081868766786,
+   "mi_acaso": 8.491689979349434e-05
+  },
+  {
+   "coluna": "Medical_Keyword_8",
+   "tipo": "keyword",
+   "mi": 0.000208188113007796,
+   "mi_bruto": 0.0002906234487795436,
+   "mi_acaso": 8.243533577174757e-05
+  },
+  {
+   "coluna": "Medical_Keyword_26",
+   "tipo": "keyword",
+   "mi": 0.00020334365549791266,
+   "mi_bruto": 0.0002755240018408717,
+   "mi_acaso": 7.218034634295906e-05
+  },
+  {
+   "coluna": "Medical_Keyword_44",
+   "tipo": "keyword",
+   "mi": 0.0001959334191684351,
+   "mi_bruto": 0.00027360534695503947,
+   "mi_acaso": 7.767192778660437e-05
+  },
+  {
+   "coluna": "Product_Info_7",
+   "tipo": "categórica",
+   "mi": 0.0001616357644542599,
+   "mi_bruto": 0.000295839460197435,
+   "mi_acaso": 0.0001342036957431751
+  },
+  {
+   "coluna": "Medical_Keyword_6",
+   "tipo": "keyword",
+   "mi": 0.00015238078303377294,
+   "mi_bruto": 0.00021286236684666507,
+   "mi_acaso": 6.048158381289212e-05
+  },
+  {
+   "coluna": "Medical_Keyword_39",
+   "tipo": "keyword",
+   "mi": 0.00012211576195868588,
+   "mi_bruto": 0.0002027735119361042,
+   "mi_acaso": 8.06577499774183e-05
+  },
+  {
+   "coluna": "Medical_Keyword_20",
+   "tipo": "keyword",
+   "mi": 9.954677724174313e-05,
+   "mi_bruto": 0.0002040948704058771,
+   "mi_acaso": 0.00010454809316413398
+  },
+  {
+   "coluna": "Medical_Keyword_2",
+   "tipo": "keyword",
+   "mi": 9.845085001209701e-05,
+   "mi_bruto": 0.00017623229313068744,
+   "mi_acaso": 7.778144311859042e-05
+  },
+  {
+   "coluna": "Medical_Keyword_32",
+   "tipo": "keyword",
+   "mi": 5.855007540258766e-05,
+   "mi_bruto": 0.00012451276916198705,
+   "mi_acaso": 6.596269375939939e-05
+  },
+  {
+   "coluna": "Medical_Keyword_45",
+   "tipo": "keyword",
+   "mi": 3.446096370273402e-05,
+   "mi_bruto": 0.0001158078977224843,
+   "mi_acaso": 8.134693401975029e-05
+  }
+ ],
+ "familia_pares": [
+  {
+   "a": "Family_Hist_2",
+   "b": "Family_Hist_3",
+   "so_a": 24569,
+   "so_b": 20121,
+   "ambas": 0,
+   "nenhuma": 2814
+  },
+  {
+   "a": "Family_Hist_4",
+   "b": "Family_Hist_5",
+   "so_a": 32186,
+   "so_b": 14044,
+   "ambas": 0,
+   "nenhuma": 1274
+  }
+ ],
+ "familia_corr_idade": {
+  "Family_Hist_2": 0.856201375197074,
+  "Family_Hist_3": 0.35832687369217725,
+  "Family_Hist_4": 0.8951272000105579,
+  "Family_Hist_5": 0.47806935919666066
+ },
+ "vizinhanca": {
+  "k": 10,
+  "mesma_classe_media": 3.2442142059932193,
+  "mesma_classe_acaso": 1.9460041379437834,
+  "por_classe": [
+   1.2278842233999185,
+   1.1882869133918352,
+   0.9640198511166254,
+   1.1381118881118881,
+   1.4552411873840445,
+   2.4772297071595593,
+   2.096320346320346,
+   6.248016380854875
+  ],
+  "acaso_por_classe": [
+   1.0331248552235348,
+   1.1038810621854402,
+   0.16973066312885632,
+   0.24090803798934443,
+   0.9080379893444522,
+   1.8912544485859286,
+   1.3620569840166783,
+   3.2910059595257652
+  ]
+ }
+}

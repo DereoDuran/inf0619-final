@@ -1,0 +1,24 @@
+{
+ "pares": 9087,
+ "propostas_com_gemea": 5872,
+ "classe_diferente": 0.4034334763948498,
+ "dif_3_ou_mais": 0.14350170573346538,
+ "dif_4_ou_mais": 0.1175305381313965,
+ "aleatorio_classe_diferente": 0.8043740874817497,
+ "aleatorio_dif_4_ou_mais": 0.32958459169183385,
+ "exemplo": {
+  "id_a": 78202,
+  "id_b": 14338,
+  "classe_a": 8,
+  "classe_b": 1,
+  "colunas_diferentes": [
+   "Medical_History_1"
+  ],
+  "valores_a": {
+   "Medical_History_1": 5.0
+  },
+  "valores_b": {
+   "Medical_History_1": 4.0
+  }
+ }
+}
