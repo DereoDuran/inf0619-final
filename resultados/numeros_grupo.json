@@ -1,0 +1,313 @@
+{
+ "copias": {
+  "linhas": 33,
+  "grupos": 16,
+  "grupos_classe_diferente": 0
+ },
+ "e15": {
+  "bacc": 0.5402,
+  "acc": 0.5713,
+  "qwk": 0.5679
+ },
+ "cenario": {
+  "acc": 0.9589,
+  "bacc": 0.75
+ },
+ "duplas": [
+  {
+   "a": 1,
+   "b": 2,
+   "top": [
+    {
+     "coluna": "Employment_Info_3 = 1",
+     "d": 0.266
+    },
+    {
+     "coluna": "Employment_Info_2 = 1",
+     "d": 0.266
+    },
+    {
+     "coluna": "BMI",
+     "d": 0.256
+    }
+   ]
+  },
+  {
+   "a": 2,
+   "b": 3,
+   "top": [
+    {
+     "coluna": "Medical_History_15",
+     "d": 1.586
+    },
+    {
+     "coluna": "Medical_History_15 vazia",
+     "d": 1.453
+    },
+    {
+     "coluna": "Medical_History_4 = 2",
+     "d": 1.198
+    }
+   ]
+  },
+  {
+   "a": 3,
+   "b": 4,
+   "top": [
+    {
+     "coluna": "BMI",
+     "d": 0.955
+    },
+    {
+     "coluna": "Wt",
+     "d": 0.814
+    },
+    {
+     "coluna": "Product_Info_2 = A7",
+     "d": 0.446
+    }
+   ]
+  },
+  {
+   "a": 4,
+   "b": 5,
+   "top": [
+    {
+     "coluna": "Medical_History_15",
+     "d": 2.13
+    },
+    {
+     "coluna": "Medical_History_15 vazia",
+     "d": 1.867
+    },
+    {
+     "coluna": "BMI",
+     "d": 1.479
+    }
+   ]
+  },
+  {
+   "a": 5,
+   "b": 6,
+   "top": [
+    {
+     "coluna": "BMI",
+     "d": 0.701
+    },
+    {
+     "coluna": "Product_Info_2 = A7",
+     "d": 0.52
+    },
+    {
+     "coluna": "Wt",
+     "d": 0.45
+    }
+   ]
+  },
+  {
+   "a": 6,
+   "b": 7,
+   "top": [
+    {
+     "coluna": "Medical_History_4 = 2",
+     "d": 0.551
+    },
+    {
+     "coluna": "Medical_History_24",
+     "d": 0.515
+    },
+    {
+     "coluna": "Medical_History_15",
+     "d": 0.484
+    }
+   ]
+  },
+  {
+   "a": 7,
+   "b": 8,
+   "top": [
+    {
+     "coluna": "BMI",
+     "d": 0.969
+    },
+    {
+     "coluna": "Medical_Keyword_15",
+     "d": 0.886
+    },
+    {
+     "coluna": "Medical_History_23 = 3",
+     "d": 0.857
+    }
+   ]
+  }
+ ],
+ "duplas_n_colunas": 218,
+ "mh15": {
+  "classes": {
+   "1": {
+    "zero": 368,
+    "1a10": 121,
+    "acima10": 1300,
+    "vazia": 3117,
+    "n": 4906
+   },
+   "2": {
+    "zero": 219,
+    "1a10": 113,
+    "acima10": 1281,
+    "vazia": 3629,
+    "n": 5242
+   },
+   "3": {
+    "zero": 471,
+    "1a10": 187,
+    "acima10": 55,
+    "vazia": 93,
+    "n": 806
+   },
+   "4": {
+    "zero": 652,
+    "1a10": 267,
+    "acima10": 109,
+    "vazia": 116,
+    "n": 1144
+   },
+   "5": {
+    "zero": 0,
+    "1a10": 4,
+    "acima10": 949,
+    "vazia": 3359,
+    "n": 4312
+   },
+   "6": {
+    "zero": 3,
+    "1a10": 24,
+    "acima10": 2431,
+    "vazia": 6523,
+    "n": 8981
+   },
+   "7": {
+    "zero": 0,
+    "1a10": 1,
+    "acima10": 1305,
+    "vazia": 5162,
+    "n": 6468
+   },
+   "8": {
+    "zero": 1,
+    "1a10": 3,
+    "acima10": 1986,
+    "vazia": 13638,
+    "n": 15628
+   }
+  },
+  "zero_total": 1714,
+  "zero_classes_1a4": 0.9977
+ },
+ "vizinhos": {
+  "colunas": [
+   "Medical_History_15",
+   "BMI",
+   "Product_Info_4",
+   "Medical_History_4",
+   "Medical_History_23",
+   "Medical_History_30",
+   "Wt",
+   "Medical_History_32",
+   "Product_Info_2",
+   "Medical_History_28",
+   "Medical_History_1",
+   "Medical_History_24",
+   "Medical_History_39",
+   "Medical_History_18",
+   "Medical_History_5"
+  ],
+  "dims": 50,
+  "matriz": [
+   [
+    8137,
+    8206,
+    1378,
+    1759,
+    4916,
+    9664,
+    5969,
+    9031
+   ],
+   [
+    7648,
+    10984,
+    1180,
+    1202,
+    6733,
+    10260,
+    6028,
+    8385
+   ],
+   [
+    1236,
+    1155,
+    1878,
+    1552,
+    524,
+    1172,
+    234,
+    309
+   ],
+   [
+    1594,
+    1076,
+    1442,
+    4050,
+    196,
+    1747,
+    429,
+    906
+   ],
+   [
+    4910,
+    6459,
+    617,
+    257,
+    12459,
+    9161,
+    4437,
+    4820
+   ],
+   [
+    9180,
+    9712,
+    1160,
+    1955,
+    7881,
+    29225,
+    13419,
+    17278
+   ],
+   [
+    5643,
+    5488,
+    215,
+    485,
+    3525,
+    12427,
+    16688,
+    20209
+   ],
+   [
+    8299,
+    7805,
+    267,
+    919,
+    4065,
+    16011,
+    19867,
+    99047
+   ]
+  ],
+  "corr_fora_diagonal": 0.759,
+  "corr_diagonal": 0.759,
+  "mais_proximo_mesma_classe": 0.4012,
+  "acaso_mesma_classe": 0.1946
+ }
+}
