@@ -4,6 +4,508 @@
   "grupos": 16,
   "grupos_classe_diferente": 0
  },
+ "spearman": [
+  {
+   "coluna": "BMI",
+   "rho": -0.428
+  },
+  {
+   "coluna": "Wt",
+   "rho": -0.3973
+  },
+  {
+   "coluna": "Medical_History_15",
+   "rho": 0.32
+  },
+  {
+   "coluna": "Medical_History_23",
+   "rho": 0.3089
+  },
+  {
+   "coluna": "Medical_Keyword_15",
+   "rho": -0.289
+  },
+  {
+   "coluna": "Medical_History_4",
+   "rho": 0.2828
+  },
+  {
+   "coluna": "Product_Info_4",
+   "rho": 0.2467
+  },
+  {
+   "coluna": "Medical_Keyword_3",
+   "rho": -0.2388
+  },
+  {
+   "coluna": "Ins_Age",
+   "rho": -0.216
+  },
+  {
+   "coluna": "Medical_History_39",
+   "rho": 0.2085
+  },
+  {
+   "coluna": "InsuredInfo_6",
+   "rho": 0.1629
+  },
+  {
+   "coluna": "Medical_Keyword_48",
+   "rho": -0.1596
+  },
+  {
+   "coluna": "Medical_History_6",
+   "rho": 0.1596
+  },
+  {
+   "coluna": "Medical_History_1",
+   "rho": 0.1567
+  },
+  {
+   "coluna": "Medical_History_16",
+   "rho": -0.1402
+  },
+  {
+   "coluna": "Insurance_History_5",
+   "rho": 0.1395
+  },
+  {
+   "coluna": "Medical_History_24",
+   "rho": 0.1368
+  },
+  {
+   "coluna": "Medical_History_40",
+   "rho": 0.1227
+  },
+  {
+   "coluna": "Medical_Keyword_23",
+   "rho": -0.1217
+  },
+  {
+   "coluna": "Ht",
+   "rho": -0.1214
+  },
+  {
+   "coluna": "Medical_History_13",
+   "rho": 0.1214
+  },
+  {
+   "coluna": "Medical_History_33",
+   "rho": 0.1211
+  },
+  {
+   "coluna": "Medical_History_30",
+   "rho": -0.1171
+  },
+  {
+   "coluna": "Medical_Keyword_25",
+   "rho": -0.1164
+  },
+  {
+   "coluna": "Insurance_History_2",
+   "rho": -0.1116
+  },
+  {
+   "coluna": "Employment_Info_3",
+   "rho": -0.1021
+  },
+  {
+   "coluna": "InsuredInfo_1",
+   "rho": 0.101
+  },
+  {
+   "coluna": "Family_Hist_4",
+   "rho": -0.0971
+  },
+  {
+   "coluna": "InsuredInfo_7",
+   "rho": -0.0951
+  },
+  {
+   "coluna": "Medical_Keyword_1",
+   "rho": -0.0898
+  },
+  {
+   "coluna": "Medical_Keyword_38",
+   "rho": -0.0881
+  },
+  {
+   "coluna": "InsuredInfo_5",
+   "rho": -0.0877
+  },
+  {
+   "coluna": "Medical_Keyword_42",
+   "rho": -0.0855
+  },
+  {
+   "coluna": "Family_Hist_1",
+   "rho": 0.0841
+  },
+  {
+   "coluna": "InsuredInfo_2",
+   "rho": -0.0831
+  },
+  {
+   "coluna": "Medical_History_29",
+   "rho": 0.0828
+  },
+  {
+   "coluna": "Product_Info_3",
+   "rho": -0.0799
+  },
+  {
+   "coluna": "Medical_History_18",
+   "rho": -0.0796
+  },
+  {
+   "coluna": "Medical_History_28",
+   "rho": -0.0766
+  },
+  {
+   "coluna": "Medical_Keyword_24",
+   "rho": -0.0749
+  },
+  {
+   "coluna": "Medical_History_27",
+   "rho": 0.0743
+  },
+  {
+   "coluna": "Medical_History_17",
+   "rho": 0.0733
+  },
+  {
+   "coluna": "Medical_Keyword_37",
+   "rho": -0.0726
+  },
+  {
+   "coluna": "Medical_Keyword_40",
+   "rho": -0.0716
+  },
+  {
+   "coluna": "Employment_Info_5",
+   "rho": 0.0705
+  },
+  {
+   "coluna": "Medical_History_20",
+   "rho": 0.0694
+  },
+  {
+   "coluna": "Medical_History_12",
+   "rho": -0.0659
+  },
+  {
+   "coluna": "Medical_History_9",
+   "rho": 0.0636
+  },
+  {
+   "coluna": "Family_Hist_2",
+   "rho": -0.0633
+  },
+  {
+   "coluna": "Medical_History_5",
+   "rho": -0.063
+  },
+  {
+   "coluna": "Medical_History_32",
+   "rho": 0.0599
+  },
+  {
+   "coluna": "Medical_Keyword_10",
+   "rho": -0.0587
+  },
+  {
+   "coluna": "Employment_Info_1",
+   "rho": 0.0582
+  },
+  {
+   "coluna": "Medical_Keyword_46",
+   "rho": -0.0568
+  },
+  {
+   "coluna": "Medical_Keyword_47",
+   "rho": -0.0559
+  },
+  {
+   "coluna": "Medical_History_38",
+   "rho": -0.0552
+  },
+  {
+   "coluna": "Medical_History_8",
+   "rho": -0.0516
+  },
+  {
+   "coluna": "Medical_Keyword_22",
+   "rho": -0.0509
+  },
+  {
+   "coluna": "Medical_Keyword_43",
+   "rho": -0.0499
+  },
+  {
+   "coluna": "Medical_Keyword_31",
+   "rho": -0.0486
+  },
+  {
+   "coluna": "Medical_History_10",
+   "rho": 0.0481
+  },
+  {
+   "coluna": "Employment_Info_2",
+   "rho": 0.0474
+  },
+  {
+   "coluna": "Medical_History_21",
+   "rho": -0.0467
+  },
+  {
+   "coluna": "Medical_History_34",
+   "rho": 0.0463
+  },
+  {
+   "coluna": "Medical_Keyword_27",
+   "rho": -0.0452
+  },
+  {
+   "coluna": "Medical_Keyword_16",
+   "rho": -0.0449
+  },
+  {
+   "coluna": "Medical_History_11",
+   "rho": 0.0442
+  },
+  {
+   "coluna": "Medical_History_31",
+   "rho": 0.0436
+  },
+  {
+   "coluna": "Employment_Info_4",
+   "rho": -0.0419
+  },
+  {
+   "coluna": "Medical_Keyword_35",
+   "rho": -0.0414
+  },
+  {
+   "coluna": "Medical_History_22",
+   "rho": 0.0411
+  },
+  {
+   "coluna": "Medical_Keyword_33",
+   "rho": -0.0408
+  },
+  {
+   "coluna": "Medical_History_35",
+   "rho": -0.0397
+  },
+  {
+   "coluna": "Medical_History_2",
+   "rho": 0.0379
+  },
+  {
+   "coluna": "Medical_Keyword_36",
+   "rho": -0.0377
+  },
+  {
+   "coluna": "Medical_Keyword_4",
+   "rho": -0.0366
+  },
+  {
+   "coluna": "Medical_Keyword_19",
+   "rho": -0.0362
+  },
+  {
+   "coluna": "Medical_Keyword_9",
+   "rho": -0.0356
+  },
+  {
+   "coluna": "Medical_Keyword_13",
+   "rho": -0.033
+  },
+  {
+   "coluna": "Medical_Keyword_12",
+   "rho": -0.0324
+  },
+  {
+   "coluna": "InsuredInfo_4",
+   "rho": 0.0321
+  },
+  {
+   "coluna": "Medical_Keyword_18",
+   "rho": -0.0316
+  },
+  {
+   "coluna": "Medical_History_37",
+   "rho": 0.0311
+  },
+  {
+   "coluna": "Product_Info_6",
+   "rho": -0.0296
+  },
+  {
+   "coluna": "Medical_History_41",
+   "rho": -0.0294
+  },
+  {
+   "coluna": "Medical_Keyword_34",
+   "rho": -0.029
+  },
+  {
+   "coluna": "Medical_History_14",
+   "rho": 0.0269
+  },
+  {
+   "coluna": "Medical_Keyword_28",
+   "rho": -0.0268
+  },
+  {
+   "coluna": "Employment_Info_6",
+   "rho": 0.0252
+  },
+  {
+   "coluna": "Medical_Keyword_7",
+   "rho": -0.025
+  },
+  {
+   "coluna": "Medical_History_19",
+   "rho": -0.0249
+  },
+  {
+   "coluna": "Medical_Keyword_11",
+   "rho": -0.0244
+  },
+  {
+   "coluna": "Medical_Keyword_21",
+   "rho": -0.0234
+  },
+  {
+   "coluna": "Medical_History_3",
+   "rho": 0.0231
+  },
+  {
+   "coluna": "Medical_Keyword_14",
+   "rho": -0.0226
+  },
+  {
+   "coluna": "Medical_History_7",
+   "rho": 0.0221
+  },
+  {
+   "coluna": "Medical_Keyword_44",
+   "rho": -0.0206
+  },
+  {
+   "coluna": "Medical_Keyword_5",
+   "rho": -0.0201
+  },
+  {
+   "coluna": "Medical_Keyword_29",
+   "rho": -0.0185
+  },
+  {
+   "coluna": "Medical_Keyword_26",
+   "rho": -0.0174
+  },
+  {
+   "coluna": "Medical_Keyword_2",
+   "rho": -0.0138
+  },
+  {
+   "coluna": "Medical_Keyword_30",
+   "rho": -0.0133
+  },
+  {
+   "coluna": "Insurance_History_8",
+   "rho": 0.013
+  },
+  {
+   "coluna": "Insurance_History_1",
+   "rho": 0.0122
+  },
+  {
+   "coluna": "Medical_Keyword_39",
+   "rho": 0.0112
+  },
+  {
+   "coluna": "Insurance_History_4",
+   "rho": 0.0103
+  },
+  {
+   "coluna": "Family_Hist_5",
+   "rho": -0.0102
+  },
+  {
+   "coluna": "Medical_Keyword_8",
+   "rho": 0.0099
+  },
+  {
+   "coluna": "Medical_Keyword_6",
+   "rho": 0.0099
+  },
+  {
+   "coluna": "Product_Info_5",
+   "rho": -0.0096
+  },
+  {
+   "coluna": "InsuredInfo_3",
+   "rho": -0.0078
+  },
+  {
+   "coluna": "Medical_Keyword_20",
+   "rho": 0.0077
+  },
+  {
+   "coluna": "Medical_History_25",
+   "rho": 0.0069
+  },
+  {
+   "coluna": "Medical_Keyword_45",
+   "rho": 0.0067
+  },
+  {
+   "coluna": "Medical_History_26",
+   "rho": -0.0067
+  },
+  {
+   "coluna": "Medical_History_36",
+   "rho": 0.0053
+  },
+  {
+   "coluna": "Medical_Keyword_32",
+   "rho": -0.0052
+  },
+  {
+   "coluna": "Product_Info_1",
+   "rho": 0.0049
+  },
+  {
+   "coluna": "Medical_Keyword_17",
+   "rho": 0.0041
+  },
+  {
+   "coluna": "Insurance_History_7",
+   "rho": 0.0038
+  },
+  {
+   "coluna": "Medical_Keyword_41",
+   "rho": -0.0035
+  },
+  {
+   "coluna": "Insurance_History_3",
+   "rho": -0.0031
+  },
+  {
+   "coluna": "Insurance_History_9",
+   "rho": 0.003
+  },
+  {
+   "coluna": "Product_Info_7",
+   "rho": 0.0009
+  },
+  {
+   "coluna": "Family_Hist_3",
+   "rho": 0.0006
+  }
+ ],
  "e15": {
   "bacc": 0.5402,
   "acc": 0.5713,
